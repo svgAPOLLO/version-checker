@@ -93,3 +93,6 @@
 
 [solid-roadcreator]
 1.0.0
+
+[solid-emotes-vol3]
+1.0.0
