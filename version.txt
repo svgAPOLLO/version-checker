@@ -96,3 +96,6 @@
 
 [solid-emotes-vol3]
 1.0.0
+
+[solid-christmas-decor]
+1.0.0
