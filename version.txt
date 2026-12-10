@@ -14,7 +14,10 @@
 2.0.0
 
 [grp_aidoc]
-2.1.0
+3.0.0
+
+[grp_npc_doctor]
+3.0.0
 
 [grp_ai_mechanic]
 2.0.0
