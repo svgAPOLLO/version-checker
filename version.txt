@@ -89,7 +89,7 @@
 1.0.0
 
 [solid-shellcreator]
-1.0.2
+1.0.3
 
 [solid-roadcreator]
 1.0.0
