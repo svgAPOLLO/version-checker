@@ -77,7 +77,7 @@
 1.0.1
 
 [ttn-tablet]
-1.0.0
+1.0.2
 
 [solid-halloween-decor]
 1.0.0
