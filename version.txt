@@ -41,7 +41,7 @@
 1.0.1
 
 [ttn-bridge]
-1.0.2
+1.0.3
 
 [ttn-carmenu]
 1.0.0
