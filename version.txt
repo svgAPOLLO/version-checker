@@ -50,7 +50,7 @@
 1.3.1
 
 [solid-bridge]
-1.0.3
+1.0.4
 
 [solid-chat]
 1.0.0
@@ -99,3 +99,12 @@
 
 [solid-christmas-decor]
 1.0.0
+
+[solid-clothing]
+1.0.0
+
+[solid-clothing-male]
+1.0.1
+
+[solid-clothing-female]
+1.0.1
