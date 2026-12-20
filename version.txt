@@ -71,7 +71,7 @@
 1.0.1
 
 [solid-multichar]
-1.0.3
+1.0.4
 
 [solid-spawn]
 1.0.1
