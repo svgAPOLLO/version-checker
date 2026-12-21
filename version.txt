@@ -108,3 +108,6 @@
 
 [solid-clothing-female]
 1.0.1
+
+[grp_hospital]
+1.0.1
