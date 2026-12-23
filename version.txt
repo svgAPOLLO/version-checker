@@ -117,3 +117,6 @@
 
 [solid-crafting]
 1.0.0
+
+[solid-weaponprops]
+1.0.0
