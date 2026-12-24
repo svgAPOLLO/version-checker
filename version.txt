@@ -123,3 +123,6 @@
 
 [solid-kidnap]
 1.0.0
+
+[grp_mrpd]
+1.0.0
