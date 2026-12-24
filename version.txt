@@ -120,3 +120,6 @@
 
 [solid-weaponprops]
 1.0.0
+
+[solid-kidnap]
+1.0.0
