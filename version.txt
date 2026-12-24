@@ -110,7 +110,7 @@
 1.0.1
 
 [grp_hospital]
-1.0.1
+1.0.2
 
 [grp_mapdata]
 1.0.1
