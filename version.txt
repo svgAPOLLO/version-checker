@@ -79,6 +79,9 @@
 [ttn-tablet]
 1.0.2
 
+[ttn-instantcam]
+1.0.0
+
 [solid-halloween-decor]
 1.0.0
 
