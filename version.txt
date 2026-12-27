@@ -129,3 +129,6 @@
 
 [grp_mrpd]
 1.0.0
+
+[solid-roadbuilder]
+1.0.0
