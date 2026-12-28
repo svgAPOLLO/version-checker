@@ -116,7 +116,7 @@
 1.0.2
 
 [grp_mapdata]
-1.0.3
+1.1.0
 
 [solid-crafting]
 1.0.0
