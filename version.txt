@@ -132,3 +132,6 @@
 
 [solid-roadbuilder]
 1.0.0
+
+[grp_tunergarage]
+1.0.1
