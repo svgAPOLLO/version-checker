@@ -138,3 +138,6 @@
 
 [solid-buildingpainter]
 1.0.0
+
+[solid-buildingdecorator]
+1.0.0
