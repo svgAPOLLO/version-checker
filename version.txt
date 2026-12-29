@@ -141,3 +141,6 @@
 
 [solid-buildingdecorator]
 1.0.0
+
+[grp_destruction]
+1.0.1
