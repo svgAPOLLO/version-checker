@@ -134,7 +134,7 @@
 1.0.0
 
 [grp_tunergarage]
-1.0.1
+1.0.2
 
 [solid-buildingpainter]
 1.0.0
