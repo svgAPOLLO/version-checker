@@ -147,3 +147,6 @@
 
 [grp_reststop]
 1.0.0
+
+[solid-mlocreator]
+1.0.1
