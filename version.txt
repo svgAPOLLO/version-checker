@@ -153,3 +153,6 @@
 
 [solid-naturecreator]
 1.0.0
+
+[solid-naturecreatorpro]
+1.0.0
