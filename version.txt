@@ -156,3 +156,6 @@
 
 [solid-naturecreatorpro]
 1.0.0
+
+[grp_pinkmotel]
+1.0.0
