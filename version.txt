@@ -149,7 +149,7 @@
 1.0.0
 
 [solid-mlocreator]
-1.0.3
+1.1.0
 
 [solid-naturecreator]
 1.0.0
